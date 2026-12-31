@@ -2,6 +2,8 @@
 
 **roboreview is an open-source ecosystem for egocentric (head-mounted camera) robot data.** It covers the whole pipeline in one repository: download and preprocess raw video, let a model predict every step of the work, review and fix the predictions in a purpose-built review app, export the approved steps as training data, score the model against the review, and retrain it on the reviews. On factory video the model had never seen, it labels 92.5% of frames correctly, and reviewing a 5-minute clip takes 5-8 minutes instead of 40-50 by hand.
 
+Working with LeRobot datasets, or robot videos that are not egocentric? See [robocheck](https://github.com/abhishek0093/robocheck), which grew out of this project: Claude drafts the steps from your guide, you check and fix them, and a model learns from your fixes.
+
 [![Held-out frame accuracy 92.5%](https://img.shields.io/badge/held--out%20frame%20accuracy-92.5%25-brightgreen.svg)](docs/results.md)
 [![Model 0.9 MB](https://img.shields.io/badge/model-0.9%20MB-blue.svg)](docs/model.md)
 [![License: AGPL v3](https://img.shields.io/badge/license-AGPL--3.0-blue.svg)](LICENSE)
